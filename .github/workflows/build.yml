@@ -21,9 +21,9 @@ jobs:
         xcode_version: ["16.3"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
       - name: Mount SPM cache
-        uses: actions/cache@v3
+        uses: actions/cache@v3.5.0
         with:
             path: .build
             key: ${{ matrix.os }}-${{ matrix.compilation_mode }}-${{ matrix.xcode_version }}-spm-${{ hashFiles('**/Package.resolved') }}
